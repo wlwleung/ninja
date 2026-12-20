@@ -1,0 +1,6 @@
+{
+  // Must match the name of the existing Ninja Worker in Cloudflare
+  "name": "ninja",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
